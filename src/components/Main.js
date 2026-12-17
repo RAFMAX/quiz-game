@@ -34,7 +34,11 @@ function Main(){
     }
     , [index, click])
         if (click===true && index === data.length - 1 ){
-            return <h1>{score}</h1>
+            return (
+            <div>
+                <h1>{score}</h1>
+            </div>
+            )
         }else{
             return (
         <div className="main">
